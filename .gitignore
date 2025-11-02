@@ -1,0 +1,46 @@
+# ==========================================
+# Python Project .gitignore (Diti's Parser)
+# ==========================================
+
+# ---- Virtual Environment ----
+venv/
+ENV/
+env/
+.venv/
+
+# ---- Python Cache ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ---- System / Editor Files ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# ---- Environment & Config ----
+.env
+*.ini
+
+# ---- Jupyter / Notebooks ----
+.ipynb_checkpoints
+
+# ---- Build / Packaging ----
+build/
+dist/
+*.egg-info/
+
+# ---- Temporary Files ----
+*.tmp
+*.bak
+*.swp
+*.zip
+
+# ---- Results and Generated Outputs ----
+results/*.csv
+results/*.json
+
+# ---- Ignore temporary OCR outputs ----
+ocr_temp/
